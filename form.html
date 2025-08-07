@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FICTIONAL AQUARIUM｜メールフォーム</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="text/javascript" src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <!-- ヘッダー初め -->
+  <header>
+    <h1 class="logo">
+      <a href="index.html">
+        <img src="img/SUPERIOR_FISHロゴ（透過）.png">
+      </a>
+    </h1>
+    <div class="page-name">
+      <p>ご連絡用フォーム</p>
+    </div>
+  </header>
+<!-- ヘッダー終わり -->
+<!-- メインセクション始め -->
+  <main>
+    <section class="main-section article-page">
+      <div class="container">
+        <div class="heading-group">
+          <h2>Contact</h2>
+          <span>コ</span>
+          <span>ン</span>
+          <span>タ</span>
+          <span>ク</span>
+          <span>ト</span>
+        </div>
+        <div class="notes">
+            <h3>◎ 当館についてのお問い合わせ</h3>
+            <p>
+              当館についてご不明な点や心配なことなどがございましたら、お気軽にご連絡ください。
+            </p>
+            <h3>◎ 動物たちへのおたより</h3>
+            <p>
+              動物たちへのおたよりをいただいた場合にはお客様の声として展示する場合があります。
+            </p>
+            <h3>◎ 企業様のご連絡について</h3>
+            <p>
+              企業様からの各種ご連絡・ご相談受け付けております。<br>
+              取材・撮影のご依頼、コラボレーション企画、商品・サービスのご提案など、<br>
+              内容に応じて担当部署よりご対応させていただきます。
+            </p>
+        </div>
+        <form class="form-box" action="https://api.staticforms.xyz/submit" method="post">
+          <input type="hidden" name="accessKey" value="sf_ce3dd8nabecna720ma27m17a">
+          <div class="form-item">
+            <label>お名前(企業様の場合は企業名)</label>
+            <input type="text" name="name" placeholder="例）山田 太郎">
+          </div>
+          <div class="form-item">
+            <label>メールアドレス</label>
+            <input type="email" name="email" placeholder="例）example@example.com">
+          </div>
+          <div class="form-item">
+            <label>ご連絡内容</label>
+            <textarea rows="7" name="message" placeholder="ご連絡の内容をこちらにご入力ください。"></textarea>
+          </div>
+          <div class="form-item">
+            <button type="submit">送信する</button>
+          </div>
+          <div class="back-btn">
+            <a href="index.html">戻る</a>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+  <!-- メインセクション終わり -->
+  <!-- フッター始め -->
+  <footer>
+    <div class="footer-element">
+      <p class="copyright">&copy; 2023 FICTIONAL AQUARIUM</p>
+      <a href="#top" class="top-btn">
+        <img src="img/down.png" alt="トップへ戻る">
+      </a>
+    </div>
+  </footer>
+  <!-- フッター終わり -->
+</body>
+</html>
